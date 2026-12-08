@@ -1,0 +1,160 @@
+import type { Exercise } from '../lib/types.ts'
+
+const push = 'https://www.hybridcalisthenics.com/pushups'
+const squat = 'https://www.hybridcalisthenics.com/squats'
+const routine = 'https://www.hybridcalisthenics.com/routine'
+
+export const EXERCISES: Exercise[] = [
+  {
+    id: 'wall-pushup', name: 'Hít đất vào tường', english: 'Wall push-up', group: 'Đẩy', level: 'Nền tảng',
+    target: 'Ngực, tay sau; làm quen đẩy có kiểm soát.',
+    steps: ['Đứng cách tường chắc khoảng một sải tay, đặt hai tay ngang ngực, rộng hơn vai một chút.', 'Giữ đầu, thân và hông thành một đường; gập khuỷu chéo khoảng 30–45° so với thân, đưa ngực gần tường.', 'Đẩy tường để trở lại, không ưỡn lưng. Điều chỉnh khoảng cách để cuối set vẫn còn làm thêm 2–3 lần đúng kỹ thuật.'],
+    breathing: 'Hít vào khi hạ, thở ra khi đẩy.', mistakes: 'Xòe khuỷu ngang vai, rướn cổ, võng lưng.',
+    easier: 'Đứng gần tường hơn, giảm biên độ.', harder: 'Đứng xa hơn; sau đó thử hít đất chống gối.',
+    space: 'Tường chắc, sàn không trượt; không dùng cửa.', source: push,
+  },
+  {
+    id: 'knee-pushup', name: 'Hít đất chống gối', english: 'Knee push-up', group: 'Đẩy', level: 'Nền tảng',
+    target: 'Ngực và tay sau, bước đệm cho hít đất đầy đủ.',
+    steps: ['Chống tay dưới vai, gối trên sàn êm, nhấc bàn chân thoải mái; giữ đường thẳng từ đầu đến gối.', 'Siết bụng nhẹ, hạ cả ngực và hông cùng lúc; khuỷu chéo ra sau, chỉ xuống mức kiểm soát được.', 'Đẩy sàn để lên, không nhô hông trước ngực.'],
+    breathing: 'Hít vào khi hạ; thở ra khi đẩy, không nín thở.', mistakes: 'Gập tại hông, hạ mỗi đầu hoặc ép xuống quá sâu gây đau vai.',
+    easier: 'Hít đất vào tường.', harder: 'Hít đất đầy đủ, bắt đầu ít lần nhưng thân thẳng.',
+    space: 'Sàn chống trượt, đệm gối nếu cần.', source: push,
+  },
+  {
+    id: 'pushup', name: 'Hít đất', english: 'Push-up', group: 'Đẩy', level: 'Trung cấp',
+    target: 'Ngực, tay sau, vai trước và ổn định thân người.',
+    steps: ['Chống tay hơi rộng hơn vai, duỗi chân; siết bụng và mông, giữ đầu đến gót thành một đường.', 'Hạ chậm toàn thân, khuỷu chéo 30–45°, đến độ sâu không đau và vẫn kiểm soát được.', 'Đẩy sàn để lên, không khóa giật khuỷu; dừng trước khi thân bắt đầu võng.'],
+    breathing: 'Hít vào khi hạ, thở ra khi đẩy.', mistakes: 'Võng thắt lưng, xòe khuỷu, rướn cổ để chạm sàn.',
+    easier: 'Chống gối hoặc vào tường.', harder: 'Hạ 3 giây, dừng ngắn ở đáy; không cần tăng lần vô hạn.',
+    space: 'Khoảng sàn dài hơn người, không trơn.', source: push,
+    video: { id: 'PG6-_hBZCSc', language: 'VI', durationSec: 88, title: 'Hít đất cho người mới — Làng Hoa Workout' },
+  },
+  {
+    id: 'pike', name: 'Đẩy vai chữ V', english: 'Pike push-up', group: 'Đẩy', level: 'Trung cấp',
+    target: 'Vai và tay sau; không phải tư thế trồng chuối.',
+    steps: ['Từ chống tay, nâng hông thành chữ V ngược; có thể hơi gập gối để lưng dài.', 'Gập khuỷu chéo ra sau, đưa đầu chậm về phía trước hai tay, không đặt trọng lượng lên đầu.', 'Đẩy qua bàn tay để lên, chỉ tập biên độ không đau và còn kiểm soát.'],
+    breathing: 'Hít khi xuống, thở khi đẩy.', mistakes: 'Chống đầu xuống sàn, dồn áp lực cổ, gập khuỷu ngang.',
+    easier: 'Giữ chữ V không gập khuỷu, hoặc hít đất tường.', harder: 'Tăng dần biên độ có kiểm soát; không kê chân bằng đồ tự chế.',
+    space: 'Sàn không trượt, cổ tay/vai chịu tải không đau.', source: 'https://gmb.io/handstand/',
+    video: { id: 'VBWb0VhXhPw', language: 'VI', durationSec: 147, title: 'Hướng dẫn Pike Push Up — Toàn Vạn Calisthenics' },
+  },
+  {
+    id: 'scapula', name: 'Đẩy bả vai', english: 'Scapular push-up', group: 'Lưng & kiểm soát', level: 'Nền tảng',
+    target: 'Kiểm soát bả vai; không thay thế bài kéo có tải.',
+    steps: ['Chống hai tay dưới vai, hai gối dưới hông, giữ cổ trung lập.', 'Giữ khuỷu thẳng nhưng không khóa giật, để ngực hạ nhẹ giữa hai vai mà không võng lưng.', 'Đẩy sàn để hai bả vai tách ra, lưng trên nâng nhẹ; biên độ nhỏ, chuyển động chậm.'],
+    breathing: 'Thở ra khi đẩy, hít vào khi trở lại.', mistakes: 'Gập khuỷu thành hít đất, nhún vai sát tai hoặc võng lưng.',
+    easier: 'Đứng chống tay vào tường.', harder: 'Duỗi chân thành plank nếu vẫn giữ thân ổn định.',
+    space: 'Sàn hoặc tường chắc; không dùng điểm neo.', source: routine,
+    video: { id: 'NKekqeudgWs', language: 'EN', durationSec: 16, title: 'Scap Push Ups — The Active Life (bản duỗi chân)' },
+  },
+  {
+    id: 'prone-w', name: 'Nằm sấp kéo khuỷu chữ W', english: 'Prone W raise', group: 'Lưng & kiểm soát', level: 'Nền tảng',
+    target: 'Kiểm soát vai/lưng trên; tải nhẹ, không tương đương row hay pull-up.',
+    steps: ['Nằm sấp, trán trên khăn sạch mỏng, tay tạo chữ W và khuỷu hơi thấp hơn vai.', 'Giữ bụng nhẹ, kéo bả vai về sau/xuống rồi nhấc tay khỏi sàn một chút, không ngẩng đầu.', 'Giữ một nhịp và hạ chậm; nếu đau vai, giảm biên độ hoặc bỏ.'],
+    breathing: 'Thở đều, không nín thở khi giữ.', mistakes: 'Ưỡn lưng để nâng cao, ngẩng cổ, nhún vai.',
+    easier: 'Để tay chạm sàn, chỉ tập cảm giác bả vai.', harder: 'Giữ 2–3 giây ở trên, không cố nâng cao.',
+    space: 'Sàn êm, đủ chỗ dang tay.', source: routine,
+  },
+  {
+    id: 'squat', name: 'Ngồi xuống đứng lên', english: 'Bodyweight squat', group: 'Chân', level: 'Nền tảng',
+    target: 'Đùi trước, mông và kiểm soát thân dưới.',
+    steps: ['Đứng chân rộng khoảng vai, mũi chân hơi mở theo tư thế thoải mái.', 'Đưa hông xuống giữa hai chân, gối hướng cùng mũi chân, giữ cả bàn chân áp sàn.', 'Xuống đến mức gót không nhấc và lưng không cuộn; đẩy sàn đứng lên, không bật nhảy.'],
+    breathing: 'Hít khi hạ, thở khi đứng.', mistakes: 'Gối sụp vào trong, nhấc gót, cố xuống sâu khi mất thăng bằng.',
+    easier: 'Squat nông hơn, chậm và vững.', harder: 'Hạ trong 3 giây, dừng 1 giây ở dưới.',
+    space: 'Sàn phẳng, không trượt; không cần ghế.', source: squat,
+    video: { id: 'lSv_J53UTR0', language: 'VI', durationSec: 67, title: 'Ba bước động tác squat — Củ Cải Xào' },
+  },
+  {
+    id: 'split-squat', name: 'Chùng chân tại chỗ', english: 'Split squat', group: 'Chân', level: 'Nền tảng',
+    target: 'Đùi, mông; mỗi set tính đủ cả hai bên.',
+    steps: ['Đứng một chân trước, một chân sau, hai chân không trên cùng một đường hẹp.', 'Hạ thẳng người bằng cách gập hai gối; gót chân trước giữ sàn, gối hướng theo mũi chân.', 'Đẩy chân trước đứng lên, không lao người; tập đủ hai bên, đổi bên chậm.'],
+    breathing: 'Hít khi xuống, thở khi lên.', mistakes: 'Bước quá hẹp gây loạng choạng, đập gối sau xuống sàn.',
+    easier: 'Biên độ nông, chạm nhẹ đầu ngón tay vào tường để thăng bằng.', harder: 'Hạ chậm 3 giây và dừng ngắn.',
+    space: 'Khoảng sàn đủ bước dài; tường chắc chỉ hỗ trợ thăng bằng.', source: squat,
+    video: { id: 'VccqgVjqfl8', language: 'VI', durationSec: 163, title: 'Split Squat — The Thinking Trainer Việt Nam' },
+  },
+  {
+    id: 'bridge', name: 'Nâng hông', english: 'Glute bridge', group: 'Chân', level: 'Nền tảng',
+    target: 'Mông và mặt sau đùi.',
+    steps: ['Nằm ngửa, gập gối, bàn chân đặt sàn rộng bằng hông và cách mông một khoảng thoải mái.', 'Siết bụng nhẹ, ấn gót/bàn chân xuống để nâng hông đến khi vai–hông–gối gần một đường.', 'Giữ 1–2 giây bằng mông rồi hạ chậm, không đẩy lưng lên cao.'],
+    breathing: 'Thở ra khi nâng, hít vào khi hạ.', mistakes: 'Ưỡn thắt lưng, đẩy bằng cổ hoặc chỉ bằng mũi chân.',
+    easier: 'Nâng thấp hơn, giữ hai chân.', harder: 'Giữ trên lâu hơn hoặc nâng hông một chân khi khung chậu vẫn ngang.',
+    space: 'Sàn êm, đầu và vai luôn tựa thoải mái.', source: routine,
+    video: { id: '5LYoFBq3TfI', language: 'VI', durationSec: 45, title: 'Glute Bridge — Swequity' },
+  },
+  {
+    id: 'hinge', name: 'Gập hông đứng', english: 'Bodyweight hip hinge', group: 'Chân', level: 'Nền tảng',
+    target: 'Học gập tại hông và kiểm soát chuỗi sau; không thay deadlift có tải.',
+    steps: ['Đứng chân rộng bằng hông, gối hơi chùng, tay đặt tại nếp hông.', 'Đẩy hông ra sau, thân nghiêng như một khối, giữ cổ theo cột sống.', 'Dừng khi thấy căng nhẹ mặt sau đùi trước lúc lưng cuộn, siết mông đứng lên.'],
+    breathing: 'Hít khi gập, thở khi đứng.', mistakes: 'Cúi lưng thay vì gập hông, ngửa cổ, khóa gối.',
+    easier: 'Biên độ ngắn.', harder: 'Hạ chậm và kiểm soát; không tự thêm tải thiếu an toàn.',
+    space: 'Khoảng trống phía sau hông.', source: routine,
+  },
+  {
+    id: 'calf', name: 'Nhón gót', english: 'Calf raise', group: 'Chân', level: 'Nền tảng',
+    target: 'Bắp chân và kiểm soát cổ chân.',
+    steps: ['Đứng hai chân rộng bằng hông, có thể chạm nhẹ tường để giữ thăng bằng.', 'Nhấc gót từ từ bằng cách ấn qua phần trước bàn chân, giữ cổ chân không đổ sang bên.', 'Dừng một nhịp rồi hạ gót chậm về sàn.'],
+    breathing: 'Thở đều suốt động tác.', mistakes: 'Nhún bật, lật cổ chân ra ngoài, cố tập khi đau gân gót.',
+    easier: 'Nâng thấp hơn, dùng hai chân.', harder: 'Một chân nếu thăng bằng và không đau; không đứng mép bậc.',
+    space: 'Sàn phẳng, tường chắc tùy chọn.', source: routine,
+  },
+  {
+    id: 'dead-bug', name: 'Bọ chết', english: 'Dead bug', group: 'Core', level: 'Nền tảng',
+    target: 'Ổn định thân người khi tay/chân chuyển động.',
+    steps: ['Nằm ngửa, tay hướng trần, hông và gối gập khoảng 90°, giữ lưng dưới ổn định tự nhiên.', 'Duỗi chậm một chân và tay đối diện đến mức lưng không võng; bên còn lại giữ yên.', 'Thu về rồi đổi bên. Nếu khó, chỉ chạm gót xuống sàn và để tay yên. Mỗi bên tính một lần.'],
+    breathing: 'Thở ra dài khi duỗi; hít khi thu về.', mistakes: 'Ưỡn lưng để duỗi xa, giật nhanh hoặc nín thở.',
+    easier: 'Chỉ hạ một gót, tay giữ yên.', harder: 'Duỗi dài hơn, không hy sinh tư thế lưng.',
+    space: 'Sàn êm đủ duỗi tay chân.', source: routine,
+    video: { id: 'pgKKsbU3pq0', language: 'VI', durationSec: 46, title: 'Hướng dẫn Dead Bug — Ryan Coach' },
+  },
+  {
+    id: 'plank', name: 'Giữ thân trên cẳng tay', english: 'Forearm plank', group: 'Core', level: 'Nền tảng',
+    target: 'Chống ưỡn lưng, ổn định toàn thân.',
+    steps: ['Đặt khuỷu ngay dưới vai, cẳng tay tựa sàn, duỗi chân hoặc chống gối.', 'Siết bụng/mông vừa đủ, giữ đầu–hông–gót gần thẳng, mắt nhìn sàn.', 'Giữ trong thời gian còn thở đều; dừng trước khi võng lưng hoặc đau vai.'],
+    breathing: 'Thở đều, không gồng nín.', mistakes: 'Võng lưng, nhô hông cao, cố giữ quá lâu dù mất tư thế.',
+    easier: 'Chống gối, giữ 10–15 giây mỗi lần.', harder: 'Tăng chất lượng và thời gian đến 30–40 giây trước khi đổi biến thể.',
+    space: 'Sàn êm chống trượt.', source: routine,
+    video: { id: 'LqH4Oh7znf4', language: 'VI', durationSec: 72, title: 'Hướng dẫn Plank — S2 ODEN / Esuhai' },
+  },
+  {
+    id: 'side-plank', name: 'Giữ thân nghiêng', english: 'Side plank', group: 'Core', level: 'Nền tảng',
+    target: 'Ổn định bên thân, mỗi set gồm hai bên.',
+    steps: ['Nằm nghiêng, khuỷu dưới vai; bản dễ gập hai gối, bản đầy đủ duỗi chân.', 'Nâng hông để đầu–hông–gối hoặc gót thành một đường, ngực hướng trước.', 'Giữ rồi hạ nhẹ, đổi bên; không cố nếu đau vai.'],
+    breathing: 'Thở đều khi giữ.', mistakes: 'Xoay ngực xuống sàn, võng hông, nhún vai sát tai.',
+    easier: 'Gập gối và giảm thời gian.', harder: 'Duỗi chân, giữ tư thế trước khi tăng thời gian.',
+    space: 'Sàn êm, không trượt.', source: routine,
+    video: { id: 'F3wXgc3jxZM', language: 'VI', durationSec: 69, title: 'Hướng dẫn Side Plank — Ryan Coach' },
+  },
+  {
+    id: 'bird-dog', name: 'Duỗi tay chân đối bên', english: 'Bird dog', group: 'Core', level: 'Nền tảng',
+    target: 'Kiểm soát thân và khung chậu.',
+    steps: ['Chống hai tay dưới vai, gối dưới hông, lưng trung lập.', 'Vươn một tay về trước và chân đối diện về sau thấp ngang thân; giữ hai bên hông ngang.', 'Thu chậm rồi đổi bên, không nhấc chân cao bằng cách ưỡn lưng. Mỗi bên tính một lần.'],
+    breathing: 'Thở ra khi vươn, hít khi thu.', mistakes: 'Xoay hông, ngửa cổ, nâng chân quá cao.',
+    easier: 'Chỉ duỗi tay hoặc chỉ trượt một chân.', harder: 'Giữ 2–3 giây ở cuối, giữ hông không xoay.',
+    space: 'Sàn êm, đủ chỗ duỗi.', source: routine,
+    video: { id: 'Ks1pIg9TMqA', language: 'VI', durationSec: 206, title: 'Hướng dẫn Bird Dog — The Thinking Trainer Việt Nam' },
+  },
+  {
+    id: 'march', name: 'Đi tại chỗ nhịp vừa', english: 'Low-impact march', group: 'Cardio', level: 'Nền tảng',
+    target: 'Tăng vận động tại nhà, không bật nhảy.',
+    steps: ['Đứng thẳng thoải mái, bắt đầu bước chậm để tỉnh người và làm nóng.', 'Nâng từng chân ở độ cao thoải mái, phối hợp đánh tay, tăng nhịp dần để thở nhanh hơn nhưng vẫn nói được thành câu.', 'Có thể xen bước ngang; giảm nhịp khi hụt hơi. Kết thúc bằng bước chậm, không dừng đột ngột.'],
+    breathing: 'Thở tự nhiên theo nhịp, không nín.', mistakes: 'Nâng gối cao bằng cách ngả lưng, cố chạy/nhảy khi vừa ngủ dậy.',
+    easier: 'Bước chậm hoặc đi bộ nhẹ.', harder: 'Tăng nhịp tay/chân vừa phải; không biến thành HIIT.',
+    space: 'Sàn không trượt, không vật cản; có thể thay bằng đi bộ nơi an toàn.', source: 'https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html',
+  },
+  {
+    id: 'mobility', name: 'Thả lỏng và vận động khớp', english: 'Gentle mobility', group: 'Linh hoạt', level: 'Nền tảng',
+    target: 'Chuẩn bị hoặc hồi phục nhẹ; không tính như cardio vừa.',
+    steps: ['Bắt đầu bằng bước chậm 1–2 phút, xoay vai nhẹ và đóng/mở bàn tay.', 'Chuyển trọng lượng chân, gập/duỗi cổ chân và gập hông nông; mỗi động tác vài lần chậm.', 'Đổi tư thế thong thả, giữ biên độ dễ chịu; không ép giãn, xoay cổ mạnh hoặc nảy người.'],
+    breathing: 'Thở chậm tự nhiên.', mistakes: 'Ép khớp đến đau, giãn quá mạnh khi người chưa ấm.',
+    easier: 'Giảm biên độ và thời lượng.', harder: 'Không cần nâng cường độ; đây là phần nhẹ.',
+    space: 'Sàn phẳng, có thể chạm tường chắc để thăng bằng.', source: routine,
+  },
+]
+
+export function exerciseById(id: string): Exercise {
+  const found = EXERCISES.find((exercise) => exercise.id === id)
+  if (!found) throw new Error(`Không tìm thấy bài tập: ${id}`)
+  return found
+}
